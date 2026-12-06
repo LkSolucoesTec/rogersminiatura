@@ -1,0 +1,3 @@
+import { photo } from '../lib/photos';
+import { Link } from '../lib/router';
+export default function BrandBanner(){return <section aria-label="Roger's Miniaturas — sua paixão em miniatura" className="relative border-y border-white/10 bg-black py-8 md:py-12"><div className="mx-auto max-w-[1600px] px-4 md:px-8" data-reveal><img src={photo('banner-final')} alt="Roger's Miniaturas: Colecione, apaixone-se, acelere. Sua paixão em miniatura." className="block h-auto w-full" loading="lazy"/><div className="mt-5 flex flex-wrap items-center justify-between gap-4"><p className="font-display text-lg uppercase md:text-2xl">Sua paixão em <span className="text-[#f02b24]">miniatura.</span></p><Link to="/catalogo" className="btn-red">Explore a garagem →</Link></div></div></section>}
